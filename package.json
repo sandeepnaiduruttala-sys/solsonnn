@@ -1,0 +1,25 @@
+{
+  "name": "solson",
+  "version": "1.0.0",
+  "description": "Solana Wallet Manager",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node ./src/index.js",
+    "dev": "nodemon ./src/index.js",
+    "build": "echo 'Build step - installing dependencies'",
+    "vercel-build": "echo 'Vercel build complete'"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.98.4",
+    "bcryptjs": "^3.0.3",
+    "bip39": "^3.1.0",
+    "crypto-js": "^4.2.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongodb": "^7.2.0",
+    "mongoose": "^9.6.2",
+    "nodemailer": "^9.0.1",
+    "nodemon": "^3.1.14"
+  }
+}
